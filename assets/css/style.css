@@ -1831,3 +1831,4 @@ body.menu-open .raiff-pill{display:none}
   .hx-pfoot{position:relative;left:auto;right:auto;bottom:auto;margin:14px var(--gut) 0;flex-direction:column-reverse;align-items:flex-start;justify-content:flex-start;flex-wrap:nowrap}
   .hx-pmeta{text-align:left}
 }
+.hx-fest{display:block;color:var(--red);font-size:.62em;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.45em}
