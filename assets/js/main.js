@@ -14,6 +14,35 @@ const TICKETS = {
   labelSoon: "Billetterie : patience, patience…"
 };
 
+
+/* =========================================================
+   ⚙️ OFFRE RAIFFEISEN MEMBERPLUS : un seul endroit à modifier.
+     etat : "ouverte"  → pastille + encart avec bouton
+            "complet"  → l'encart reste (merci Raiffeisen) avec « Complet »
+            "masquee"  → tout disparaît du site
+     url  : lien du portail MemberPlus pour réserver
+   ========================================================= */
+const RAIFFEISEN = {
+  etat: "ouverte",
+  url: ""                              // ← coller le lien MemberPlus
+};
+
+function renderRaiffeisen(){
+  document.documentElement.dataset.raiff = RAIFFEISEN.etat;
+  const pill = document.querySelector(".raiff-pill");
+  if(pill){
+    const t = ()=>pill.classList.toggle("on", window.scrollY > window.innerHeight*0.6);
+    window.addEventListener("scroll", t, {passive:true}); t();
+  }
+  document.querySelectorAll("[data-raiff-link]").forEach(el=>{
+    if(RAIFFEISEN.etat === "ouverte" && RAIFFEISEN.url){
+      el.setAttribute("href", RAIFFEISEN.url);
+      el.setAttribute("target","_blank");
+      el.setAttribute("rel","noopener");
+    }
+  });
+}
+
 function renderTickets(){
   document.querySelectorAll("[data-tickets]").forEach(el=>{
     const label = el.querySelector("span");
@@ -453,7 +482,7 @@ function initPhotoMarquee(){
 }
 
 document.addEventListener("DOMContentLoaded",()=>{
-  renderTickets(); initNav(); initReveal(); initDots();
+  renderTickets(); renderRaiffeisen(); initNav(); initReveal(); initDots();
   initCursor(); initDrag(); initReel(); initSubnav();
   initNewsletter(); initClock(); initPhotoMarquee(); initMovie(); initFit();
   window.__tedxReady = true;   // témoin pour le filet de sécurité des pages
