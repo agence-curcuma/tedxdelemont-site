@@ -8,8 +8,8 @@
        Tous les boutons du site s'activent automatiquement.
    ========================================================= */
 const TICKETS = {
-  open: false,                          // ← passer à true le jour de l'ouverture
-  url: "",                              // ← coller le lien de la billetterie
+  open: true,                           // ← billetterie ouverte (mise en ligne mer. 2.12.2026 au soir)
+  url: "https://infomaniak.events/fr-ch/conferences/tedxdelemont-theme-exploration/cdb6eec0-b170-4e4f-819f-682246d5b384/events/402808",
   labelOpen: "Réserver ma place",
   labelSoon: "Billetterie : patience, patience…"
 };
@@ -24,7 +24,7 @@ const TICKETS = {
    ========================================================= */
 const RAIFFEISEN = {
   etat: "ouverte",
-  url: ""                              // ← coller le lien MemberPlus
+  url: "https://login.raiffeisen.ch/fr?Location=https%3A%2F%2Fmemberplus.raiffeisen.ch%2Ffr%3Fwelcome%3Dtrue&source=https%3A%2F%2Fmemberplus.raiffeisen.ch%2Ffr%3Fwelcome%3Dtrue"
 };
 
 function renderRaiffeisen(){
