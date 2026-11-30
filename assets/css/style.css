@@ -1847,3 +1847,7 @@ body.menu-open .raiff-pill{display:none}
 .guest .role{margin-bottom:1rem}
 .guest .sum{max-width:60ch}
 @media (max-width:640px){.guest{grid-template-columns:1fr}.guest-ph{max-width:260px}}
+/* Programme 2027 : 6 conférenciers, 2 lignes de 3 (3 lignes de 2 sur tablette) */
+.speakers.s3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1150px){.speakers.s3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.speakers.s3{grid-template-columns:1fr}}
