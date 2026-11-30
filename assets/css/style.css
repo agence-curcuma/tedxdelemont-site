@@ -1882,3 +1882,11 @@ body.menu-open .raiff-pill{display:none}
  .soiree-tl{margin-left:6px}
  .soiree-tl li::after{left:calc(-1.4rem - 1px)}
 }
+
+/* Encart Raiffeisen sans pastille, plus aéré */
+.raiff{grid-template-columns:1fr auto;padding:clamp(28px,4vw,56px)}
+.raiff-kicker{font-weight:800;font-size:clamp(2rem,4.2vw,3.4rem);letter-spacing:-.035em;line-height:1;color:#fff!important;margin:0 0 clamp(16px,2vw,24px)!important}
+.raiff .logo{height:clamp(24px,2.4vw,32px);display:block;margin:0 0 clamp(16px,2vw,24px)}
+.raiff h3{line-height:1.3;margin:0 0 clamp(12px,1.6vw,20px);max-width:28ch}
+.raiff p{line-height:1.7}
+@media (max-width:760px){.raiff{grid-template-columns:1fr}}
