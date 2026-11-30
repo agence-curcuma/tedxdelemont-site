@@ -1901,3 +1901,5 @@ body.menu-open .raiff-pill{display:none}
 }
 /* Header : pas de ligne grise au-dessus du bas du header */
 .hx-pfoot{border-top:0}
+/* Header : illustration remontée (30.11) */
+@media (min-width:901px){ .hx-art{padding:clamp(96px,12vh,120px) 0 clamp(150px,19.5vh,200px)} }
