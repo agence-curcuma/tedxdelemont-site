@@ -1899,3 +1899,5 @@ body.menu-open .raiff-pill{display:none}
             mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 70%,transparent 100%);
             mask-composite:intersect}
 }
+/* Header : pas de ligne grise au-dessus du bas du header */
+.hx-pfoot{border-top:0}
