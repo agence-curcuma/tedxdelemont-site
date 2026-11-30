@@ -1903,3 +1903,11 @@ body.menu-open .raiff-pill{display:none}
 .hx-pfoot{border-top:0}
 /* Header : illustration remontée (30.11) */
 @media (min-width:901px){ .hx-art{padding:clamp(96px,12vh,120px) 0 clamp(150px,19.5vh,200px)} }
+/* Mobile : fondu sur les 4 côtés de l'illustration (30.11) */
+@media (max-width:900px){
+  .hx-art img{
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 78%,transparent 100%);
+    -webkit-mask-composite:source-in;
+            mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 78%,transparent 100%);
+            mask-composite:intersect}
+}
