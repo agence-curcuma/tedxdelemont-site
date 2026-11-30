@@ -1866,3 +1866,6 @@ body.menu-open .raiff-pill{display:none}
 .tile.person{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.35rem;text-align:center;text-decoration:none}
 .tile.person .pn{color:#fff;font-weight:700;font-size:1.35rem;letter-spacing:-.02em}
 .tile.person .pr{color:rgba(255,255,255,.65);font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+
+/* Logos horizontaux des partenaires soutien : même largeur visuelle, cadre blanc ou non */
+.partners-27 img.hz,.tile.dk .frame img.hz{width:var(--w);max-width:100%;max-height:none;height:auto}
