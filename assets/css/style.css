@@ -1869,3 +1869,16 @@ body.menu-open .raiff-pill{display:none}
 
 /* Logos horizontaux des partenaires soutien : même largeur visuelle, cadre blanc ou non */
 .partners-27 img.hz,.tile.dk .frame img.hz{width:var(--w);max-width:100%;max-height:none;height:auto}
+/* Ligne du temps : la ligne s'arrête au dernier point */
+.soiree-tl{border-top:0}
+.soiree-tl li::after{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:var(--line)}
+.soiree-tl li:last-child::after{display:none}
+.soiree-tl li::before{z-index:1}
+@media (max-width:860px){
+ .soiree-tl{border-left:0}
+ .soiree-tl li::after{top:.55rem;bottom:-.55rem;left:calc(-1.4rem - 1px);right:auto;width:1px;height:auto}
+}
+@media (max-width:860px){
+ .soiree-tl{margin-left:6px}
+ .soiree-tl li::after{left:calc(-1.4rem - 1px)}
+}
