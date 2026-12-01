@@ -1976,3 +1976,5 @@ body.menu-open .raiff-pill{display:none}
   .nav .nav-right .pill{font-size:1.7rem!important}
   .hx-poster{padding-top:160px}
 }
+.soiree-host{margin:clamp(26px,3vw,40px) 0 0;font-size:clamp(1.05rem,1.4vw,1.25rem);color:rgba(255,255,255,.85)}
+.soiree-host strong{color:#fff}
