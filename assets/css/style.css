@@ -1970,3 +1970,9 @@ body.menu-open .raiff-pill{display:none}
   .wordmq b{font-size:clamp(2rem,3.4vw,3.2rem);padding:0 .3em}
   .wordmq s{font-size:clamp(1rem,2.2vw,2rem);padding:0 2.6em}
 }
+@media (min-width:1081px){
+  .nav .brand{height:110px}
+  .nav .brand img{height:88px!important}
+  .nav .nav-right .pill{font-size:1.7rem!important}
+  .hx-poster{padding-top:160px}
+}
