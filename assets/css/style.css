@@ -2007,3 +2007,14 @@ body.menu-open .raiff-pill{display:none}
   .tiles.partners-27 .lead-partner ~ .tile:last-child:nth-child(even){grid-column:1 / -1}
   .tiles.partners-27 .person .pr{font-size:.62rem;letter-spacing:.12em}
 }
+/* bandeau photo de la salle avant le programme */
+.prog-intro{position:relative;margin:0;background:#000;overflow:hidden}
+.prog-intro img{display:block;width:100%;height:auto}
+.prog-intro::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.15) 55%,rgba(0,0,0,.85) 100%)}
+.prog-intro h2{position:absolute;z-index:1;left:clamp(20px,5vw,80px);right:clamp(20px,5vw,80px);bottom:clamp(22px,5vw,72px);margin:0;
+  color:#fff;font-weight:800;letter-spacing:-.02em;line-height:1.02;font-size:clamp(2rem,6.2vw,6rem);text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.prog-intro h2 .script{color:var(--red);font-weight:400;letter-spacing:0;font-size:1.15em;margin-left:.1em}
+#programme-liste{padding-top:clamp(40px,6vw,90px)}
+.prog-intro h2 .script{color:#fff}
+.prog-intro::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.9) 100%)}
