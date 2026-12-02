@@ -1978,3 +1978,12 @@ body.menu-open .raiff-pill{display:none}
 }
 .soiree-host{margin:clamp(26px,3vw,40px) 0 0;font-size:clamp(1.05rem,1.4vw,1.25rem);color:rgba(255,255,255,.85)}
 .soiree-host strong{color:#fff}
+/* visuel EXPLORATION toujours lisible en entier (écrans larges et peu hauts) */
+@media (min-width:1081px){
+  .hx-art img{width:auto!important;height:100%!important;max-width:92vw!important;aspect-ratio:1543/1490;object-fit:contain!important}
+}
+@media (min-width:1081px){
+  .hx-art img{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%),linear-gradient(180deg,#000 0%,#000 88%,transparent 100%)!important;
+    mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%),linear-gradient(180deg,#000 0%,#000 88%,transparent 100%)!important}
+}
