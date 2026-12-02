@@ -6,7 +6,7 @@
 
 :root{
   --red:#eb0028;
-  --lime:#7ddf64;
+  --lime:#ffc24b;  /* accent secondaire : or chaud (ex-vert) */
   --black:#000;
   --ink:#0b0b0b;
   --ink-2:#121212;
@@ -570,7 +570,7 @@ body.menu-open .drawer nav a{opacity:1;transform:none}
   content:"";position:absolute;inset:-25%;z-index:0;pointer-events:none;
   background:
     radial-gradient(38% 40% at 18% 28%,rgba(235,0,40,.42),transparent 62%),
-    radial-gradient(32% 36% at 82% 18%,rgba(125,223,100,.18),transparent 62%),
+    radial-gradient(32% 36% at 82% 18%,rgba(255,194,75,.18),transparent 62%),
     radial-gradient(46% 46% at 62% 82%,rgba(235,0,40,.26),transparent 62%),
     radial-gradient(30% 30% at 35% 70%,rgba(120,180,255,.12),transparent 62%);
   filter:blur(70px) saturate(150%);
@@ -596,7 +596,7 @@ body.menu-open .drawer nav a{opacity:1;transform:none}
 }
 .glass:hover{transform:translateY(-5px);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 44px 90px rgba(0,0,0,.6)}
 .glass-red{background:linear-gradient(160deg,rgba(235,0,40,.5),rgba(235,0,40,.16));border-color:rgba(255,255,255,.22)}
-.glass-lime{background:linear-gradient(160deg,rgba(125,223,100,.34),rgba(125,223,100,.10));border-color:rgba(125,223,100,.38)}
+.glass-lime{background:linear-gradient(160deg,rgba(255,194,75,.34),rgba(255,194,75,.10));border-color:rgba(255,194,75,.38)}
 
 /* ---------- galerie photo animée (défilement continu) ---------- */
 .photomq{position:relative;overflow:hidden;padding:6px 0;
