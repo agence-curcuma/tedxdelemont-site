@@ -2016,7 +2016,7 @@ body.menu-open .raiff-pill{display:none}
   color:#fff;font-weight:800;letter-spacing:-.02em;line-height:1.02;font-size:clamp(2rem,6.2vw,6rem);text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.5)}
 .prog-intro h2 .script{color:var(--red);font-weight:400;letter-spacing:0;font-size:1.15em;margin-left:.1em}
 #programme-liste{padding-top:clamp(40px,6vw,90px)}
-.prog-intro h2 .script{color:#fff}
+.prog-intro h2 .script{color:var(--red)}
 .prog-intro::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.9) 100%)}
 @media (max-width:700px){
   .tiles.partners-27 a[aria-label="Système G"] img.hz{max-height:72px!important}
