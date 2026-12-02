@@ -286,13 +286,14 @@ function initCursor(){
   let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y,rot=0,tRot=0,lastX=x;
   window.addEventListener("mousemove",e=>{
     x=e.clientX; y=e.clientY; c.classList.add("on");
+    c.style.transform = `translate3d(${x}px,${y}px,0)`;
     tRot += (x-lastX)*0.55;      // le X tourne selon le mouvement
     lastX = x;
   });
   document.addEventListener("mouseleave",()=>c.classList.remove("on"));
   (function loop(){
-    cx += (x-cx)*.2; cy += (y-cy)*.2;
-    rot += (tRot-rot)*.08;
+    cx = x; cy = y;   // suit la souris sans retard
+    rot += (tRot-rot)*.15;
     c.style.transform = `translate3d(${cx}px,${cy}px,0)`;
     svg.style.transform = `rotate(${rot}deg)`;
     requestAnimationFrame(loop);
