@@ -2039,3 +2039,13 @@ body.menu-open .raiff-pill{display:none}
   #partenaires .tier:not(:first-of-type){margin-top:clamp(22px,2.6vw,36px)!important}
   #partenaires .tier .hd{margin-bottom:14px}
 }
+/* ordinateur : header photo + EXPLORATION animé ; mobile : illustration carrée */
+@media (min-width:1081px){
+  .hx.hx-poster{display:none!important}
+  .hx.hx-desk{padding-top:160px}
+  .prog-intro{display:none!important}
+}
+@media (max-width:1080px){
+  .hx.hx-desk{display:none!important}
+}
+@media (max-width:1080px){.eyebrow-desk{display:none!important}}
