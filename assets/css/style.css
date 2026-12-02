@@ -1987,3 +1987,23 @@ body.menu-open .raiff-pill{display:none}
     -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%),linear-gradient(180deg,#000 0%,#000 88%,transparent 100%)!important;
     mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%),linear-gradient(180deg,#000 0%,#000 88%,transparent 100%)!important}
 }
+/* partenaires : logos plus petits sur mobile, 2 par ligne (CCJE en tête sur toute la largeur) */
+@media (max-width:700px){
+  .tiles.partners-27{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  .tiles.partners-27 .tile{min-height:0!important;height:auto!important;aspect-ratio:auto!important;padding:18px 14px!important}
+  .tiles.partners-27 .lead-partner{grid-column:1 / -1}
+  .tiles.partners-27 .tile img{max-height:44px!important;max-width:100%!important;width:auto!important;height:auto!important}
+  .tiles.partners-27 .lead-partner img{max-height:70px!important}
+  .tiles.partners-27 .tile img.hz{width:min(var(--w),100%)!important;max-height:none!important}
+  .tiles.partners-27 .frame{padding:6px 8px!important}
+  .tiles.partners-27 .frame img{max-height:34px!important}
+  .tiles.partners-27 .person .pn{font-size:1rem}
+}
+@media (max-width:700px){
+  .tiles.partners-27 .tile img.hz{width:auto!important;max-width:100%!important;max-height:40px!important}
+  .tiles.partners-27 .tile{min-height:84px!important}
+  .tiles.partners-27 .frame img{max-height:30px!important}
+  .tiles.partners-27 a[aria-label="DécorLight"] .frame img{max-height:52px!important}
+  .tiles.partners-27 .lead-partner ~ .tile:last-child:nth-child(even){grid-column:1 / -1}
+  .tiles.partners-27 .person .pr{font-size:.62rem;letter-spacing:.12em}
+}
