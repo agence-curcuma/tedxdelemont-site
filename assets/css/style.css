@@ -2052,8 +2052,8 @@ body.menu-open .raiff-pill{display:none}
 
 /* sous-menu de page : plus lisible, se lit comme un menu */
 @media (min-width:701px){
-  .subnav ul{padding:16px 0;gap:10px;justify-content:center}
-  .subnav a{font-size:.9rem;letter-spacing:.09em;color:#e6e6e6;padding:.65em 1.15em}
+  .subnav ul{padding:14px 0;gap:2px;justify-content:safe center}
+  .subnav a{font-size:.85rem;letter-spacing:.06em;color:#e6e6e6;padding:.6em .85em}
 }
 @media (max-width:700px){
   .subnav a{font-size:.8rem;color:#e6e6e6}
