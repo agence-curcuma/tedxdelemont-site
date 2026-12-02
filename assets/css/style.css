@@ -189,7 +189,7 @@ p{margin:0 0 1.05em}
 }
 .cursor.on{opacity:1}
 .cursor.hot{width:64px;height:64px;margin:-32px 0 0 -32px}
-.cursor svg{width:100%;height:100%;display:block}
+.cursor svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 0 2px rgba(0,0,0,.75)) drop-shadow(0 1px 5px rgba(0,0,0,.45))}
 .cursor .xline{stroke:var(--red);stroke-width:9;stroke-linecap:round;transition:stroke .3s}
 .cursor.hot .xline{stroke:var(--lime)}
 .cursor .ring{fill:none;stroke:rgba(255,255,255,.35);stroke-width:2;opacity:0;transition:opacity .35s}
