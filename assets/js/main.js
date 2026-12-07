@@ -23,7 +23,7 @@ const TICKETS = {
      url  : lien du portail MemberPlus pour réserver
    ========================================================= */
 const RAIFFEISEN = {
-  etat: "ouverte",
+  etat: "complet",
   url: "https://login.raiffeisen.ch/fr?Location=https%3A%2F%2Fmemberplus.raiffeisen.ch%2Ffr%3Fwelcome%3Dtrue&source=https%3A%2F%2Fmemberplus.raiffeisen.ch%2Ffr%3Fwelcome%3Dtrue"
 };
 
